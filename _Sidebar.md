@@ -8,3 +8,4 @@
 * [[上传头像|https://github.com/ksvc/KSVSShortVideoKit_Android/wiki#25-%E4%B8%8A%E4%BC%A0%E5%A4%B4%E5%83%8F]]
 ## [[错误码|错误码]]
 ## [[IKSVSShortVideoAuthListener |IKSVSShortVideoAuthListener]]
+## [[IKSVSShortVideoRequestListener|IKSVSShortVideoRequestListener]]
