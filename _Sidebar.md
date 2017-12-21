@@ -1,14 +1,8 @@
 # [[金山云短视频解决方案|Home]]
-
-## 1. 基本功能说明
-### 1.1 通用
-* [[SDK鉴权|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/SDKAuth]]
-   * ~~SDK在线鉴权~~(v2.0版本后不再支持)
-   * [[SDK离线鉴权|offlinesdkauth]]
-* [[音频编辑|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/audio_config]]
-* [[滤镜(特效)|https://github.com/ksvc/KSYStreamer_Android/wiki/style_filter]]
-* [[美颜|https://github.com/ksvc/KSYStreamer_Android/wiki/Video_Filter_Inner]]
-* [[自定义滤镜|https://github.com/ksvc/KSYStreamer_Android/wiki/Video_Filter]]
-* [[包容量|SDKSize]]
-* [[变声变调|https://github.com/ksvc/KSYStreamer_Android/wiki/Audio_Filter]]
-* [[产出内容|https://github.com/ksvc/KSYMediaEditorKit_Android/wiki/content]] 
+## [[集成说明|https://github.com/ksvc/KSVSShortVideoKit_Android/wiki#1-%E9%9B%86%E6%88%90%E8%AF%B4%E6%98%8E]]
+## [[功能集成流程|https://github.com/ksvc/KSVSShortVideoKit_Android/wiki#2-%E5%8A%9F%E8%83%BD%E9%9B%86%E6%88%90%E6%B5%81%E7%A8%8B]]
+* [[鉴权|https://github.com/ksvc/KSVSShortVideoKit_Android/wiki#21-%E9%89%B4%E6%9D%83]]
+* [[开启录制页和播放器|https://github.com/ksvc/KSVSShortVideoKit_Android/wiki#22-%E5%BC%80%E5%90%AF%E5%BD%95%E5%88%B6%E9%A1%B5%E5%92%8C%E6%92%AD%E6%94%BE%E5%99%A8]]
+* [[开启推荐页|https://github.com/ksvc/KSVSShortVideoKit_Android/wiki#23-%E5%BC%80%E5%90%AF%E6%8E%A8%E8%8D%90%E9%A1%B5]]
+* [[已上传视频|https://github.com/ksvc/KSVSShortVideoKit_Android/wiki#24-%E5%B7%B2%E4%B8%8A%E4%BC%A0%E8%A7%86%E9%A2%91]]
+* [[上传头像|https://github.com/ksvc/KSVSShortVideoKit_Android/wiki#25-%E4%B8%8A%E4%BC%A0%E5%A4%B4%E5%83%8F]]
