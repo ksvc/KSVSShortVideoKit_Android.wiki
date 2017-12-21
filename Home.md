@@ -8,8 +8,10 @@
 * 通过github下载相应的AAR或者通过jCenter依赖相应的aar
 ## 2. 功能集成流程
 ### 2.1 鉴权
-1. 注册鉴权监听器
+
 IKSVSShortVideoListener 具体方法解释详见：[[IKSVSShortVideoListener|IKSVSShortVideoListener]]
+
+1. 注册鉴权监听器
 ```java
  /**
   *  通过KSVSShortVideoKitManager静态方法Add一个监听器，用于监听鉴权的成功与失败。
@@ -102,7 +104,9 @@ IKSVSShortVideoListener 具体方法解释详见：[[IKSVSShortVideoListener|IKS
 您看：虽然和启动播放页、录制页不一样，但也就需要这么四行代码搞定，这对您而言很简单吧～～～
 ### 2.4 已上传视频
 这一部分我只能使用接口的形式提供给您了，因为我并不知道您个人中心页是什么样子(产品认定：已上传视频您肯定会放给个人中心页～)
+
 IKSVSShortVideoRequestListener 具体方法解释详见：[[IKSVSShortVideoRequestListener|IKSVSShortVideoRequestListener]]
+
 1. 获取已上传视频
 ```java
 //TODO： 首先，获取KSVSShortVideoKitManager对象。您没有看错，之前的都是静态方法，获取已上传视频就需要KSVSShortVideoKitManager对象了
@@ -139,6 +143,7 @@ mKitManager.release();
 ```
 ### 2.5 上传头像
 本来我所提供的接口到2.4就停止了。但是产品说：为了让客户上传头像更加简单一点，要求我们提供上传头像的接口...
+
 IKSVSShortVideoListener 具体方法解释详见：[[IKSVSShortVideoListener|IKSVSShortVideoListener]]
 
 ```java
