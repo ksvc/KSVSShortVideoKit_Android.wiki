@@ -6,3 +6,4 @@
 * [[开启推荐页|https://github.com/ksvc/KSVSShortVideoKit_Android/wiki#23-%E5%BC%80%E5%90%AF%E6%8E%A8%E8%8D%90%E9%A1%B5]]
 * [[已上传视频|https://github.com/ksvc/KSVSShortVideoKit_Android/wiki#24-%E5%B7%B2%E4%B8%8A%E4%BC%A0%E8%A7%86%E9%A2%91]]
 * [[上传头像|https://github.com/ksvc/KSVSShortVideoKit_Android/wiki#25-%E4%B8%8A%E4%BC%A0%E5%A4%B4%E5%83%8F]]
+## [[错误码|错误码]]
