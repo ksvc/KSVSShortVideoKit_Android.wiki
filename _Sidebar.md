@@ -9,3 +9,4 @@
 ## [[错误码|错误码]]
 ## [[IKSVSShortVideoAuthListener |IKSVSShortVideoAuthListener]]
 ## [[IKSVSShortVideoRequestListener|IKSVSShortVideoRequestListener]]
+## [[IKSVSShortVideoListener|IKSVSShortVideoListener]]
