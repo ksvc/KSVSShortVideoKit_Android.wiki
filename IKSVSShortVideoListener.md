@@ -4,6 +4,7 @@
 * 回调线程：主线程
 * 具体参数如何使用
   1. @param String type:表示具体的模块信息，现在已有模块
+
   |参数值|模块信息|
   |:--:|--|
   |KSVS_LISTENER_TYPE_RECORD|录制模块状态改变|
@@ -28,6 +29,7 @@ eg:上传头像，SettingActivity.java
 * 回调线程：主线程
 * 具体参数如何使用
  1. @param String type:表示具体的模块信息，现在已有模块
+
   |参数值|模块信息|
   |:--:|--|
   |KSVS_LISTENER_TYPE_RECORD|录制模块状态改变|
@@ -44,6 +46,7 @@ eg:上传头像，SettingActivity.java
 * 回调线程：主线程
 * 具体参数如何使用
  1. @param String type:表示具体的模块信息，现在已有模块
+
   |参数值|模块信息|
   |:--:|--|
   |KSVS_LISTENER_TYPE_RECORD|录制模块状态改变|
