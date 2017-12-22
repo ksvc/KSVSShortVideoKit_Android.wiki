@@ -161,7 +161,7 @@ mKitManager.uploadFile(String, String, IKSVSShortVideoListener)
 **用好uploadFile方法**
 * 如果您要和我一样通过uploadFile上传用户头像，那么至少要保证图片不要太大。如果太大会咋样？上传慢、展示慢。。。反正我是忍不了这个展示慢的情况
 * 上传了头像，您一定需要头像的地址(zhe shi fei hua):可以看看SettingActivity中的实现，在IKSVSShortVideoListener的onInfo方法中,通过data.getString(IKSVSShortVideoUpload.UPLOAD_INFO_FILE_PATH);就能拿到具体的地址了
-* 拿到地址之后要怎么处理：最好叫您APP服务端同学存以下这个地址。不然...万一APP忘了这个地址咋办
+* 拿到地址之后要怎么处理：最好叫您APP服务端同学存一下这个地址。不然...万一APP忘了这个地址咋办
 
 
 
