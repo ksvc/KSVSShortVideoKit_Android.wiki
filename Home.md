@@ -9,7 +9,7 @@
 ## 2. 功能集成流程
 ### 2.1 鉴权
 
-IKSVSShortVideoListener 具体方法解释详见：[[IKSVSShortVideoListener|IKSVSShortVideoListener]]
+IKSVSShortVideoAuthListener 具体方法解释详见：[[IKSVSShortVideoAuthListener|IKSVSShortVideoAuthListener]]
 
 1. 注册鉴权监听器
 ```java
